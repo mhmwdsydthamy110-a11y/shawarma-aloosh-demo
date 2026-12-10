@@ -5,3 +5,6 @@
 ::selection{background:#D9551B;color:#fff}
 .hero h1 span{color:#EE7A33}
 .mcol h3{border-bottom-color:rgba(217,85,27,.32)}
+
+img{color:transparent;font-size:0}
+.mi-th,.pdp-media{background-color:rgba(0,0,0,.06)}
